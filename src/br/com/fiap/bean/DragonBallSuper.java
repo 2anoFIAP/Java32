@@ -44,10 +44,10 @@ public class DragonBallSuper implements DBSuper{
     public DragonBallSuper ler(String path) throws IOException {
         BufferedReader br = new BufferedReader(new FileReader(path + "/" + nome + ".txt"));
         nome = br.readLine();
-        KI = br.read();
-        Tecnicas = br.read();
-        Velocidade = br.read();
-        Transformacoes = br.read();
+        KI = Integer.valueOf(br.readLine());
+        Tecnicas = Integer.valueOf(br.readLine());
+        Velocidade = Integer.valueOf(br.readLine());
+        Transformacoes = Integer.valueOf(br.readLine());
         br.close();
         return this;
     }
